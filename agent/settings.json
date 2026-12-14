@@ -1,7 +1,7 @@
 {
-  "lastChangelogVersion": "1.3.0",
-  "defaultProvider": "sherlock",
-  "defaultModel": "zai-org/GLM-5.3",
+  "lastChangelogVersion": "1.10.0",
+  "defaultProvider": "strata",
+  "defaultModel": "qwen4-35b-a3b-ud-iq4_xs",
   "defaultThinkingLevel": "high",
   "theme": "dark",
   "enableInstallTelemetry": false,
@@ -14,5 +14,10 @@
     "npm:@jamesjfoong/pi-ollama"
   ],
   "tuiMode": "regular",
-  "hideThinkingBlock": true
+  "hideThinkingBlock": true,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-model-picker\",\"scope\":\"user\"}": "1.0.0",
+    "{\"source\":\"npm:@jamesjfoong/pi-ollama\",\"scope\":\"user\"}": "1.0.3"
+  }
 }

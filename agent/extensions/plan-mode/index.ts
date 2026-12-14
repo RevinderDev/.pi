@@ -57,6 +57,9 @@ export default function planModeExtension(pi: ExtensionAPI): void {
 	});
 
 	function updateStatus(ctx: ExtensionContext): void {
+		// Notify other extensions (e.g. claude-status-bar) of state changes
+		pi.events.emit("plan-mode:changed", { enabled: planModeEnabled, executing: executionMode });
+
 		// Footer status
 		if (executionMode && todoItems.length > 0) {
 			const completed = todoItems.filter((t) => t.completed).length;

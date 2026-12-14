@@ -1,9 +1,10 @@
+# Ignore everything by default
 *
 
-
+# ...but keep walking into directories so negations below can match
 !*/
 
-# Explicitly track safe configuration files
+# Explicitly track safe configuration files (match at any depth)
 !config.json
 !settings.json
 !package.json
@@ -13,10 +14,14 @@
 !APPEND_SYSTEM.md
 !caveman.json
 
-# Explicitly track custom tools, prompts, themes, and extensions
-!extensions/**
-!themes/**
-!prompts/**
-!skills/**
+# Explicitly track custom tools, prompts, themes, and extensions (any depth,
+# e.g. agent/extensions/, extensions/)
+!**/extensions/**
+!**/themes/**
+!**/prompts/**
+!**/skills/**
 
-extensions/**/node_modules/
+# Never track dependencies or local secrets, even under tracked dirs
+**/node_modules/
+auth.json
+sessions/
