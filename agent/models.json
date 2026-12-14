@@ -66,6 +66,33 @@
           "contextWindow": 262144
         }
       ]
+    },
+    "strata": {
+      "baseUrl": "http://192.168.0.214:8080/v1",
+      "api": "openai-completions",
+      "apiKey": "$STRATA_LOCAL_API_KEY",
+      "compat": {
+        "supportsDeveloperRole": false,
+        "supportsReasoningEffort": false
+      },
+      "models": [
+        {
+          "id": "qwen4-35b-a3b-ud-iq4_xs",
+          "name": "Qwen4-35B-A3B (Strata, local)",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "contextWindow": 131072,
+          "maxTokens": 16384,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
+        }
+      ]
     }
   }
 }
