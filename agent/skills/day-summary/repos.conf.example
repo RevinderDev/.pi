@@ -1,0 +1,3 @@
+# Default repo dirs scanned by day-summary.sh when no repo-dir args are given.
+# One path per line; "#" comments and blank lines ignored; "~" is expanded.
+~/Your-Path
